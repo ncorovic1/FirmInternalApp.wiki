@@ -1,4 +1,5 @@
-Svaka ozbiljnija IT firma posjeduje aplikaciju koja se koristi interno za operacije poput upravljanja korisnicima, dokumentima i zahtjevima. FirmInternalApp je upravo primjer takve aplikacije, koja olakšava svakodnevni rad u firmi, omogućava pregled relevantnih dešavanja i novosti.
+Svaka ozbiljnija IT firma posjeduje aplikaciju koja se koristi interno za operacije poput upravljanja korisnicima, dokumentima i zahtjevima. FirmInternalApp je upravo primjer takve aplikacije, koja olakšava svakodnevni rad u firmi, omogućava pregled relevantnih dešavanja i novosti.<br>
 Aplikacija će raspolagati sa 4 modula, te će omogućiti sljedeće funkcionalne zahtjeve: upravljanje obavijestima, upravljanje godišnjim odmorima, upravljanje dokumentima, kao i dvije vrste korisnika i privilegije shodno dodijeljenom tipu. Ukoliko se radi o administratoru, dodatne privilegije bi omogućile brisanje i dodavanje dokumenata. Uposlenik HR tima će se razlikovati po mogućnostima odobravanja ili odbijanja zahtjeva za godišnji odmor. Svi ostali korisnici će imati pristup predaji zahtjeva, pregledu uposlenika po timovima, dodavanju novih timova i sl.
+***
 
 1. [Početna dokumentacija](https://github.com/ncorovic1/FirmInternalApp/blob/master/Dokumentacija/Dokumentacija%20-%20FirmInternalApp.pdf)
